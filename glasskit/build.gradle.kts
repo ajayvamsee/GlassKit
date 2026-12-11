@@ -57,8 +57,11 @@ dependencies {
     api(libs.androidx.compose.foundation)
     api(libs.androidx.compose.ui)
     api(libs.androidx.compose.ui.graphics)
+    api(libs.kotlinx.coroutines.core)
+    api(libs.kotlinx.coroutines.android)
     implementation(libs.androidx.compose.material3)
     implementation(libs.kyant.shapes)
+    testImplementation(libs.kotlinx.coroutines.test)
 }
 
 val hasSigningKey = providers.gradleProperty("signingInMemoryKey").isPresent

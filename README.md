@@ -175,7 +175,7 @@ Developers integrating GlassKit can fully customize the library's appearance—i
 
 | Configuration Domain | Property | Type | Description |
 | :--- | :--- | :--- | :--- |
-| **`GlassColors`** | `surfaceTint` | `Color` | Translucent color tint drawn over frosted glass surfaces |
+| **`GlassColors`** | `surfaceTint` | `Color` | Translucent color tint drawn over frosted glass surfaces; defaults to `Color.Transparent` for pure crystal glass |
 | | `backgroundOverlay` | `Color` | Color overlay for glass containers |
 | | `accent` | `Color` | Accent color for buttons, active sliders, and toggles |
 | | `borderColor` | `Color` | Edge highlight and glass outline accent color |

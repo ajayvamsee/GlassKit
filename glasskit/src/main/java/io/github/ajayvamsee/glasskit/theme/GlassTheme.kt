@@ -18,29 +18,29 @@ import com.kyant.shapes.Capsule
 /**
  * GlassKit color tokens used by its high-level components.
  *
- * @property surfaceTint translucent tint drawn over glass surfaces.
+ * @property surfaceTint translucent tint drawn over glass surfaces; defaults to [Color.Transparent].
  * @property backgroundOverlay color used by [io.github.ajayvamsee.glasskit.effect.GlassBackground].
  * @property accent tint used by glass buttons, active sliders, and toggles.
  * @property borderColor border/highlight accent color applied to glass outlines.
  */
 @Immutable
 data class GlassColors(
-    val surfaceTint: Color,
-    val backgroundOverlay: Color,
+    val surfaceTint: Color = Color.Transparent,
+    val backgroundOverlay: Color = Color.Transparent,
     val accent: Color,
     val borderColor: Color = Color.White.copy(alpha = 0.35f)
 )
 
 private val LightGlassColors = GlassColors(
-    surfaceTint = Color.White.copy(alpha = 0.40f),
-    backgroundOverlay = Color.White.copy(alpha = 0.08f),
+    surfaceTint = Color.Transparent,
+    backgroundOverlay = Color.Transparent,
     accent = Color(0xFF0284C7),
     borderColor = Color.White.copy(alpha = 0.55f)
 )
 
 private val DarkGlassColors = GlassColors(
-    surfaceTint = Color.White.copy(alpha = 0.10f),
-    backgroundOverlay = Color.Black.copy(alpha = 0.12f),
+    surfaceTint = Color.Transparent,
+    backgroundOverlay = Color.Transparent,
     accent = Color(0xFF38BDF8),
     borderColor = Color.White.copy(alpha = 0.22f)
 )
@@ -92,8 +92,8 @@ data class GlassThemeConfig(
 ) {
     companion object {
         fun light(
-            surfaceTint: Color = LightGlassColors.surfaceTint,
-            backgroundOverlay: Color = LightGlassColors.backgroundOverlay,
+            surfaceTint: Color = Color.Transparent,
+            backgroundOverlay: Color = Color.Transparent,
             accent: Color = LightGlassColors.accent,
             borderColor: Color = LightGlassColors.borderColor,
             blurRadius: Dp = 16.dp,
@@ -112,8 +112,8 @@ data class GlassThemeConfig(
         )
 
         fun dark(
-            surfaceTint: Color = DarkGlassColors.surfaceTint,
-            backgroundOverlay: Color = DarkGlassColors.backgroundOverlay,
+            surfaceTint: Color = Color.Transparent,
+            backgroundOverlay: Color = Color.Transparent,
             accent: Color = DarkGlassColors.accent,
             borderColor: Color = DarkGlassColors.borderColor,
             blurRadius: Dp = 16.dp,
